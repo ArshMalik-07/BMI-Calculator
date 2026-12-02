@@ -1,3 +1,4 @@
+
 function calculateBMI() {
   var heightInput = document.getElementById("height");
   var weightInput = document.getElementById("weight");
